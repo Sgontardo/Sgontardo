@@ -9,7 +9,7 @@
 </p> -->
 
 <p align="center">
-  Soy estudiante desarrollador de software (full-stack con enfoque en backend y sistemas). Trabajo principalmente con <b>JavaScript, Python, Java y C++</b>. Me gusta poder dar soluciones a los problemas comunes de la vida a través de la automatización y programación. En este portafolio encontrarás algunos de mis proyectos más importantes como estudiante, así como información sobre mi experiencia y habilidades técnicas
+  Soy estudiante desarrollador de software (full-stack con enfoque en backend y sistemas). Trabajo principalmente con <b>JavaScript, Python, Java y C++</b>. Me gusta poder dar soluciones a los problemas comunes a través de la automatización y programación. En este portafolio encontrarás algunos de mis proyectos más importantes como estudiante, así como información sobre mi experiencia y habilidades técnicas
 </p>
 
 <br />
